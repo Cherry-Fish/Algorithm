@@ -5,3 +5,4 @@ def solution(hp):
         return (hp//5) + (hp % 5) // 3
     else:
         return (hp//5) + ((hp % 5) // 3) + ((hp % 5) % 3)
+#바보 머저리 마지막 코드만 있으면 가능한 문제이다.;;
