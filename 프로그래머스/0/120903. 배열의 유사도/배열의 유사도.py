@@ -3,4 +3,5 @@ def solution(s1, s2):
     for i in s1:
         if i in s2:
             cnt += 1
+    #집합을 쓰자
     return cnt
